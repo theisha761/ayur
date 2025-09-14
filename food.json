@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Rice",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["chawal", "annam"],
+    "suggestions": ["Dal", "Ghee", "Vegetables"]
+  },
+  {
+    "name": "Wheat",
+    "dosha": "Kapha",
+    "incompatible_with": ["Honey"],
+    "synonyms": ["gehun", "godhuma"],
+    "suggestions": ["Rice", "Moong Dal", "Vegetables"]
+  },
+  {
+    "name": "Barley",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["jau"],
+    "suggestions": ["Buttermilk", "Vegetables", "Ghee"]
+  },
+  {
+    "name": "Millet",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["bajra"],
+    "suggestions": ["Ghee", "Dal", "Vegetables"]
+  },
+  {
+    "name": "Oats",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["jau flakes"],
+    "suggestions": ["Milk", "Honey", "Fruits"]
+  },
+  {
+    "name": "Milk",
+    "dosha": "Kapha",
+    "incompatible_with": ["Fish", "Curd", "Salt", "Onion"],
+    "synonyms": ["doodh", "ksheera"],
+    "suggestions": ["Dates", "Honey", "Rice"]
+  },
+  {
+    "name": "Curd",
+    "dosha": "Kapha",
+    "incompatible_with": ["Fish", "Milk", "Onion"],
+    "synonyms": ["dahi", "yogurt"],
+    "suggestions": ["Buttermilk", "Rice", "Moong Dal"]
+  },
+  {
+    "name": "Buttermilk",
+    "dosha": "Vata",
+    "incompatible_with": ["Fish"],
+    "synonyms": ["chaas", "takra"],
+    "suggestions": ["Cumin", "Coriander", "Rice"]
+  },
+  {
+    "name": "Butter",
+    "dosha": "Kapha",
+    "incompatible_with": ["Fish"],
+    "synonyms": ["makhan"],
+    "suggestions": ["Bread", "Rice", "Vegetables"]
+  },
+  {
+    "name": "Paneer",
+    "dosha": "Kapha",
+    "incompatible_with": ["Fish", "Radish"],
+    "synonyms": ["cottage cheese"],
+    "suggestions": ["Spinach", "Rice", "Tomato"]
+  },
+  {
+    "name": "Fish",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk", "Curd", "Jaggery"],
+    "synonyms": ["machhli", "matsya"],
+    "suggestions": ["Rice", "Lemon", "Green Vegetables"]
+  },
+  {
+    "name": "Meat",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk", "Radish"],
+    "synonyms": ["mansa", "chicken", "mutton"],
+    "suggestions": ["Rice", "Spices", "Vegetables"]
+  },
+  {
+    "name": "Eggs",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["anda"],
+    "suggestions": ["Bread", "Vegetables", "Spices"]
+  },
+  {
+    "name": "Onion",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk", "Curd"],
+    "synonyms": ["pyaz"],
+    "suggestions": ["Garlic", "Ginger", "Tomato"]
+  },
+  {
+    "name": "Garlic",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["lahsun"],
+    "suggestions": ["Onion", "Ginger", "Green Chilies"]
+  },
+  {
+    "name": "Ghee",
+    "dosha": "Vata",
+    "incompatible_with": ["Honey in equal quantity"],
+    "synonyms": ["clarified butter", "ghrita"],
+    "suggestions": ["Rice", "Dal", "Chapati"]
+  },
+  {
+    "name": "Honey",
+    "dosha": "Pitta",
+    "incompatible_with": ["Ghee in equal quantity", "Wheat"],
+    "synonyms": ["madhu"],
+    "suggestions": ["Warm Water", "Lemon", "Ginger"]
+  },
+  {
+    "name": "Dal",
+    "dosha": "Vata",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["pulses", "lentils"],
+    "suggestions": ["Rice", "Vegetables", "Ghee"]
+  },
+  {
+    "name": "Moong Dal",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["green gram", "mung"],
+    "suggestions": ["Rice", "Vegetables", "Ghee"]
+  },
+  {
+    "name": "Urad Dal",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk", "Fish"],
+    "synonyms": ["black gram"],
+    "suggestions": ["Rice", "Spices", "Ghee"]
+  },
+  {
+    "name": "Chickpeas",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["chana"],
+    "suggestions": ["Onion", "Tomato", "Cumin"]
+  },
+  {
+    "name": "Lemon",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk", "Cucumber"],
+    "synonyms": ["nimbu"],
+    "suggestions": ["Honey", "Water", "Green Salad"]
+  },
+  {
+    "name": "Banana",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["kela"],
+    "suggestions": ["Honey", "Jaggery", "Dates"]
+  },
+  {
+    "name": "Mango",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk", "Fish"],
+    "synonyms": ["aam"],
+    "suggestions": ["Rice", "Jaggery", "Honey"]
+  },
+  {
+    "name": "Apple",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["seb"],
+    "suggestions": ["Cinnamon", "Honey", "Dates"]
+  },
+  {
+    "name": "Papaya",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["papita"],
+    "suggestions": ["Lemon", "Honey", "Mint"]
+  },
+  {
+    "name": "Grapes",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["angoor"],
+    "suggestions": ["Honey", "Dates", "Mint"]
+  },
+  {
+    "name": "Guava",
+    "dosha": "Vata",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["amrood"],
+    "suggestions": ["Black Salt", "Chili Powder", "Lemon"]
+  },
+  {
+    "name": "Pineapple",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["ananas"],
+    "suggestions": ["Black Salt", "Mint", "Chili Powder"]
+  },
+  {
+    "name": "Pomegranate",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["anar"],
+    "suggestions": ["Black Salt", "Mint", "Cumin"]
+  },
+  {
+    "name": "Cucumber",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk", "Ginger"],
+    "synonyms": ["kheera"],
+    "suggestions": ["Lemon", "Mint", "Onion"]
+  },
+  {
+    "name": "Tomato",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["tamatar"],
+    "suggestions": ["Onion", "Garlic", "Cucumber"]
+  },
+  {
+    "name": "Potato",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["aloo"],
+    "suggestions": ["Rice", "Ghee", "Spinach"]
+  },
+  {
+    "name": "Spinach",
+    "dosha": "Vata",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["palak"],
+    "suggestions": ["Dal", "Rice", "Paneer"]
+  },
+  {
+    "name": "Radish",
+    "dosha": "Vata",
+    "incompatible_with": ["Milk", "Meat"],
+    "synonyms": ["mooli"],
+    "suggestions": ["Carrot", "Cucumber", "Lemon"]
+  },
+  {
+    "name": "Carrot",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["gajar"],
+    "suggestions": ["Peas", "Beans", "Cabbage"]
+  },
+  {
+    "name": "Beetroot",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["chukandar"],
+    "suggestions": ["Carrot", "Cabbage", "Spinach"]
+  },
+  {
+    "name": "Peas",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["matar"],
+    "suggestions": ["Carrot", "Potato", "Paneer"]
+  },
+  {
+    "name": "Cabbage",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["patta gobi"],
+    "suggestions": ["Carrot", "Peas", "Beans"]
+  },
+  {
+    "name": "Cauliflower",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["gobi"],
+    "suggestions": ["Potato", "Peas", "Carrot"]
+  },
+  {
+    "name": "Brinjal",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["baingan"],
+    "suggestions": ["Potato", "Tomato", "Onion"]
+  },
+  {
+    "name": "Pumpkin",
+    "dosha": "Vata",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["kaddu"],
+    "suggestions": ["Rice", "Ghee", "Moong Dal"]
+  },
+  {
+    "name": "Bitter Gourd",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["karela"],
+    "suggestions": ["Onion", "Tomato", "Spices"]
+  },
+  {
+    "name": "Bottle Gourd",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["lauki", "doodhi"],
+    "suggestions": ["Tomato", "Moong Dal", "Spices"]
+  },
+  {
+    "name": "Okra",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["bhindi", "ladyfinger"],
+    "suggestions": ["Onion", "Tomato", "Spices"]
+  },
+  {
+    "name": "Jaggery",
+    "dosha": "Kapha",
+    "incompatible_with": ["Fish"],
+    "synonyms": ["gur"],
+    "suggestions": ["Milk", "Sesame", "Peanuts"]
+  },
+  {
+    "name": "Sesame",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["til"],
+    "suggestions": ["Jaggery", "Rice", "Honey"]
+  },
+  {
+    "name": "Groundnut",
+    "dosha": "Kapha",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["moongfali", "peanut"],
+    "suggestions": ["Jaggery", "Banana", "Dates"]
+  },
+  {
+    "name": "Almonds",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["badam"],
+    "suggestions": ["Milk (alone)", "Dates", "Honey"]
+  },
+  {
+    "name": "Cashew",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["kaju"],
+    "suggestions": ["Milk (alone)", "Raisins", "Dates"]
+  },
+  {
+    "name": "Walnut",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["akhrot"],
+    "suggestions": ["Honey", "Almonds", "Dates"]
+  },
+  {
+    "name": "Raisins",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["kishmish"],
+    "suggestions": ["Milk", "Almonds", "Cashew"]
+  },
+  {
+    "name": "Dates",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["khajoor"],
+    "suggestions": ["Milk", "Honey", "Almonds"]
+  },
+  {
+    "name": "Coconut",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["nariyal"],
+    "suggestions": ["Jaggery", "Banana", "Rice"]
+  },
+  {
+    "name": "Sugar",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["cheeni"],
+    "suggestions": ["Milk", "Wheat", "Lemon Water"]
+  },
+  {
+    "name": "Salt",
+    "dosha": "Pitta",
+    "incompatible_with": ["Milk"],
+    "synonyms": ["namak"],
+    "suggestions": ["Lemon", "Black Salt", "Rock Salt"]
+  },
+  {
+    "name": "Black Salt",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["kala namak"],
+    "suggestions": ["Fruit Salad", "Lemon", "Cumin"]
+  },
+  {
+    "name": "Rock Salt",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["sendha namak"],
+    "suggestions": ["Lassi", "Fruits", "Vegetables"]
+  },
+  {
+    "name": "Black Pepper",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["kali mirch"],
+    "suggestions": ["Lemon", "Honey", "Tulsi"]
+  },
+  {
+    "name": "Turmeric",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["haldi"],
+    "suggestions": ["Milk", "Honey", "Ghee"]
+  },
+  {
+    "name": "Cumin",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["jeera"],
+    "suggestions": ["Rice", "Vegetables", "Buttermilk"]
+  },
+  {
+    "name": "Coriander",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["dhaniya"],
+    "suggestions": ["Mint", "Cumin", "Vegetables"]
+  },
+  {
+    "name": "Fenugreek",
+    "dosha": "Vata",
+    "incompatible_with": [],
+    "synonyms": ["methi"],
+    "suggestions": ["Potato", "Onion", "Spices"]
+  },
+  {
+    "name": "Mustard Seeds",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["sarson"],
+    "suggestions": ["Vegetables", "Pickles", "Spices"]
+  },
+  {
+    "name": "Fennel Seeds",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["saunf"],
+    "suggestions": ["Mouth Freshener", "Cumin", "Coriander"]
+  },
+  {
+    "name": "Cardamom",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["elaichi"],
+    "suggestions": ["Milk", "Sweets", "Tea"]
+  },
+  {
+    "name": "Clove",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["laung"],
+    "suggestions": ["Tea", "Rice", "Spices"]
+  },
+  {
+    "name": "Cinnamon",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["dalchini"],
+    "suggestions": ["Apple", "Honey", "Tea"]
+  },
+  {
+    "name": "Nutmeg",
+    "dosha": "Kapha",
+    "incompatible_with": [],
+    "synonyms": ["jaiphal"],
+    "suggestions": ["Milk", "Sweets", "Cinnamon"]
+  },
+  {
+    "name": "Saffron",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["kesar"],
+    "suggestions": ["Milk", "Rice", "Sweets"]
+  },
+  {
+    "name": "Mint",
+    "dosha": "Pitta",
+    "incompatible_with": [],
+    "synonyms": ["pudina"],
+    "suggestions": ["Lemon", "Coriander", "Cucumber"]
+  }
+]
