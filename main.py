@@ -33,7 +33,7 @@ def check_combo(mapped_foods):
     }
 
 
-@app.post("/")
+@app.post("/check_thali")
 def check_thali(input_data: FoodInput):
     foods = [f.strip() for f in input_data.foods.split(",")]
     mapped_foods = [find_food(f) for f in foods if find_food(f)]
